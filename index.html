@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K2K | Kashmir to Kanyakumari</title>
+    
+    <!-- Google Fonts: Playfair Display (Serif) & Plus Jakarta Sans (Sans-serif) -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Hero Wrapper -->
+    <div class="hero-wrapper">
+        
+        <!-- Navbar -->
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-main">K2K</span>
+                <div class="logo-sub">
+                    <span>KASHMIR TO</span>
+                    <span>KANYAKUMARI</span>
+                </div>
+            </div>
+            <div class="nav-links">
+                <a href="#">How It Works</a>
+                <a href="#">Smart Detours</a>
+                <a href="#">Our Impact</a>
+            </div>
+            <button class="nav-btn-white">Plan Responsibly</button>
+        </nav>
+
+        <!-- Hero Content -->
+        <div class="hero-content">
+            <p class="hero-eyebrow">YOUR JOURNEY. YOUR INDIA.</p>
+            <h1 class="hero-title">India is more than a<br>destination. It's a thousand<br>ways to feel alive.</h1>
+            <p class="hero-subtitle">Discover remarkable places, find experiences beyond the usual routes, and<br>travel in a way that supports the people who make India extraordinary.</p>
+            
+            <div class="hero-buttons">
+                <button class="btn-primary">Build My Journey</button>
+                <button class="btn-secondary">Explore Hidden Gems</button>
+            </div>
+            
+            <p class="hero-footer-text">From Kashmir to Kanyakumari — discover India, your way.</p>
+        </div>
+
+        <!-- Hero Bottom Bar -->
+        <div class="hero-bottom-bar">
+            <span class="location-tag">LADAKH, INDIAN HIMALAYAS</span>
+            <span class="journey-tag">A different kind of journey →</span>
+        </div>
+    </div>
+
+    <!-- The Planning Panel (Bottom Section) -->
+    <div class="search-section-wrapper">
+        <div class="search-panel">
+            
+            <!-- Panel Header -->
+            <div class="search-header">
+                <div>
+                    <h2>Where will your story take you?</h2>
+                    <p>Tell us a little about your trip. We'll help you shape the rest.</p>
+                </div>
+                <span class="sample-tag">A JAIPUR STORY · SAMPLE</span>
+            </div>
+
+            <!-- Input Grid (Updated to include Budget) -->
+            <div class="search-grid">
+                
+                <div class="input-group">
+                    <label>Where do you want to go?</label>
+                    <input type="text" id="destination" placeholder="Jaipur, Rajasthan">
+                </div>
+                
+                <div class="input-group dates-group">
+                    <label>When are you travelling?</label>
+                    <div class="date-inputs">
+                        <input type="date" id="start-date">
+                        <input type="date" id="end-date">
+                    </div>
+                    <span class="sub-label">3 days · 2 nights</span>
+                </div>
+
+                <div class="input-group">
+                    <label>Who's travelling?</label>
+                    <input type="text" id="travelers" placeholder="2 adults · 1 child">
+                    <span class="sub-label">3 travellers in total</span>
+                </div>
+
+                <!-- NEW: Budget Option added directly into the grid -->
+                <div class="input-group">
+                    <label>Budget (₹)</label>
+                    <input type="number" id="budget" placeholder="15000">
+                    <span class="sub-label">Per person</span>
+                </div>
+
+            </div>
+
+            <!-- Panel Footer -->
+            <div class="search-footer">
+                <div class="advanced-options">
+                    <span class="optional-tags">+ Interests & themes (optional)</span>
+                    <p class="disclaimer">Illustrative planner. Opens a sample itinerary, not live AI, prices or availability.</p>
+                </div>
+                <button class="btn-build-journey">Build Journey →</button>
+            </div>
+            <!-- Discover Sections - "Every corner has a story" -->
+        <section id="discover-section" class="discover-container">
+            
+            <div class="discover-intro-row">
+                <div>
+                    <span class="eyebrow-accent">FIND YOUR KIND OF INDIA</span>
+                    <h2 class="section-serif-heading">Every corner has a story.</h2>
+                    <p class="section-muted-subtitle">From snow-covered mountains to coastal sunsets, find the places that speak to you.</p>
+                </div>
+                <div class="discover-nav-count">
+                    <span>01 / DISCOVER</span>
+                </div>
+            </div>
+
+            <!-- Category Pills Filter Bar -->
+            <div class="category-filter-bar">
+                <button class="filter-btn active">All Destinations</button>
+                <button class="filter-btn">Mountains</button>
+                <button class="filter-btn">Heritage & Culture</button>
+                <button class="filter-btn">Nature & Wildlife</button>
+                <button class="filter-btn">Beaches</button>
+                <button class="filter-btn">Festivals & Local Life</button>
+                <button class="filter-btn">Spiritual Journeys</button>
+            </div>
+
+            <!-- Destinations Cards Grid -->
+            <div class="destinations-cards-grid">
+                
+                <!-- Srinagar Card -->
+                <div class="dest-grid-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=600&q=80" alt="Srinagar">
+                    </div>
+                    <div class="card-details">
+                        <div class="card-header-row">
+                            <h3>Srinagar</h3>
+                            <span class="diagonal-arrow">↗</span>
+                        </div>
+                        <span class="region-sub">Jammu & Kashmir</span>
+                        <p class="card-snippet">Slow mornings on Dal Lake, carved houseboats and the warmth of Kashmir's culture.</p>
+                        <div class="card-tags-row">
+                            <span class="tag-pill">Mountains</span>
+                            <span class="tag-pill">Local life</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jaipur Card -->
+                <div class="dest-grid-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=600&q=80" alt="Jaipur">
+                    </div>
+                    <div class="card-details">
+                        <div class="card-header-row">
+                            <h3>Jaipur</h3>
+                            <span class="diagonal-arrow">↗</span>
+                        </div>
+                        <span class="region-sub">Rajasthan</span>
+                        <p class="card-snippet">Pink sandstones, hilltop forts and craft-filled lanes that invite you to linger.</p>
+                        <div class="card-tags-row">
+                            <span class="tag-pill">Heritage</span>
+                            <span class="tag-pill">Craft</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Varanasi Card -->
+                <div class="dest-grid-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1627938823193-fd13c1c867dd?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Varanasi">
+                    </div>
+                    <div class="card-details">
+                        <div class="card-header-row">
+                            <h3>Varanasi</h3>
+                            <span class="diagonal-arrow">↗</span>
+                        </div>
+                        <span class="region-sub">Uttar Pradesh</span>
+                        <p class="card-snippet">Ancient ghats and everyday rituals along the ever-moving waters of the Ganges.</p>
+                        <div class="card-tags-row">
+                            <span class="tag-pill">Culture</span>
+                            <span class="tag-pill">Spiritualty</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kochi Card -->
+                <div class="dest-grid-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=600&q=80" alt="Kochi">
+                    </div>
+                    <div class="card-details">
+                        <div class="card-header-row">
+                            <h3>Kochi</h3>
+                            <span class="diagonal-arrow">↗</span>
+                        </div>
+                        <span class="region-sub">Kerala</span>
+                        <p class="card-snippet">Coastal flavours, historic streets and art around every unexpected corner.</p>
+                        <div class="card-tags-row">
+                            <span class="tag-pill">Food</span>
+                            <span class="tag-pill">Maritime History</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Shillong Card -->
+                <div class="dest-grid-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=600&q=80" alt="Shillong">
+                    </div>
+                    <div class="card-details">
+                        <div class="card-header-row">
+                            <h3>Shillong</h3>
+                            <span class="diagonal-arrow">↗</span>
+                        </div>
+                        <span class="region-sub">Meghalaya</span>
+                        <p class="card-snippet">Follow the music through green hills, misty waterfalls and Northeast traditions.</p>
+                        <div class="card-tags-row">
+                            <span class="tag-pill">Nature</span>
+                            <span class="tag-pill">Local life</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hampi Card -->
+                <div class="dest-grid-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1620766182966-c6eb5ed2b788?auto=format&fit=crop&w=600&q=80" alt="Hampi">
+                    </div>
+                    <div class="card-details">
+                        <div class="card-header-row">
+                            <h3>Hampi</h3>
+                            <span class="diagonal-arrow">↗</span>
+                        </div>
+                        <span class="region-sub">Karnataka</span>
+                        <p class="card-snippet">Walk between Vijayanagara ruins and boulders shaped by time.</p>
+                        <div class="card-tags-row">
+                            <span class="tag-pill">Heritage</span>
+                            <span class="tag-pill">Landscapes</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rann of Kutch Card -->
+                <div class="dest-grid-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=600&q=80" alt="Rann of Kutch">
+                    </div>
+                    <div class="card-details">
+                        <div class="card-header-row">
+                            <h3>Rann of Kutch</h3>
+                            <span class="diagonal-arrow">↗</span>
+                        </div>
+                        <span class="region-sub">Gujarat</span>
+                        <p class="card-snippet">An endless salt landscape, vivid embroidery and stories of desert life.</p>
+                        <div class="card-tags-row">
+                            <span class="tag-pill">Landscapes</span>
+                            <span class="tag-pill">Craft</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Andaman Islands Card -->
+                <div class="dest-grid-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=600&q=80" alt="Andaman Islands">
+                    </div>
+                    <div class="card-details">
+                        <div class="card-header-row">
+                            <h3>Andaman Islands</h3>
+                            <span class="diagonal-arrow">↗</span>
+                        </div>
+                        <span class="region-sub">Andaman & Nicobar Islands</span>
+                        <p class="card-snippet">Turquoise shallows, rich marine life and a slower rhythm by the sea.</p>
+                        <div class="card-tags-row">
+                            <span class="tag-pill">Beaches</span>
+                            <span class="tag-pill">Marine Life</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Spiti Valley Card -->
+                <div class="dest-grid-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=600&q=80" alt="Spiti Valley">
+                    </div>
+                    <div class="card-details">
+                        <div class="card-header-row">
+                            <h3>Spiti Valley</h3>
+                            <span class="diagonal-arrow">↗</span>
+                        </div>
+                        <span class="region-sub">Himachal Pradesh</span>
+                        <p class="card-snippet">High-altitude villages and monasteries beneath a vast Himalayan sky.</p>
+                        <div class="card-tags-row">
+                            <span class="tag-pill">Mountains</span>
+                            <span class="tag-pill">Monasteries</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Section Pagination & Meta Footer -->
+            <div class="discover-grid-footer">
+                <span class="footer-count">Showing 1-9 of 45 destinations</span>
+                <div class="pagination-controls">
+                    <button class="page-arrow">← Previous</button>
+                    <button class="page-num active">1</button>
+                    <button class="page-num">2</button>
+                    <button class="page-num">3</button>
+                    <button class="page-arrow">Next ↗</button>
+                </div>
+            </div>
+
+        </section>
+        <!-- Section 3: Smart Detours - "Take the scenic route." -->
+        <section id="scenic-route-section" class="scenic-container">
+            <div class="scenic-content-wrapper">
+                
+                <div class="scenic-intro-row">
+                    <div>
+                        <span class="scenic-eyebrow">THE INDIA BEYOND THE ITINERARY</span>
+                        <h2 class="scenic-heading">Take the scenic route.</h2>
+                        <p class="scenic-subtitle">Some of the best travel memories happen when you turn away from the usual tourist trail.</p>
+                    </div>
+                    <div class="scenic-nav-count">
+                        <span>02 / GO BEYOND</span>
+                    </div>
+                </div>
+
+                <!-- Detour Cards Grid -->
+                <div class="detours-grid">
+                    
+                    <!-- Card 1: Bagru & Craft Villages -->
+                    <div class="detour-card">
+                        <div class="detour-img-wrapper">
+                            <img src="https://plus.unsplash.com/premium_photo-1679811672048-9d4b810a7588?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Bagru Craft Village">
+                        </div>
+                        <div class="detour-details">
+                            <span class="detour-tag">BAGRU & CRAFT VILLAGES · NEAR JAIPUR</span>
+                            <h3>A little blue, a little offbeat.</h3>
+                            <p class="detour-snippet">Step into a slower Rajasthan, where hand-block printing and pottery are part of everyday life.</p>
+                            
+                            <div class="why-detour-box">
+                                <strong>Why this detour?</strong>
+                                <p>A craft-led pause for your Jaipur heritage journey. Ask permission before visiting a workshop.</p>
+                            </div>
+                            
+                            <span class="detour-time">Approx. 3–4 hours</span>
+                            <button class="btn-add-journey">Add to my journey ↗</button>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Khasi Hills -->
+                    <div class="detour-card">
+                        <div class="detour-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1470115636492-6d2b56f9146d?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Khasi Hills Trail">
+                        </div>
+                        <div class="detour-details">
+                            <span class="detour-tag">KHASI HILLS · AROUND SHILLONG</span>
+                            <h3>Follow the quieter trail.</h3>
+                            <p class="detour-snippet">Misty paths, birdsong and the greenest kind of silence.</p>
+                            
+                            <div class="why-detour-box">
+                                <strong>Why this detour?</strong>
+                                <p>For nature lovers. Choose locally guided paths and check trail conditions.</p>
+                            </div>
+                            
+                            <span class="detour-time">Approx. 2–3 hours</span>
+                            <button class="btn-add-journey">Add to my journey ↗</button>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Fort Kochi -->
+                    <div class="detour-card">
+                        <div class="detour-img-wrapper">
+                            <img src="https://plus.unsplash.com/premium_photo-1664360228159-437020f924c8?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Fort Kochi Food">
+                        </div>
+                        <div class="detour-details">
+                            <span class="detour-tag">FORT KOCHI · KERALA</span>
+                            <h3>Taste the stories of Kochi.</h3>
+                            <p class="detour-snippet">Find coastal flavours in the lanes beyond the waterfront.</p>
+                            
+                            <div class="why-detour-box">
+                                <strong>Why this detour?</strong>
+                                <p>For food-curious travellers. Ask about ingredients and local opening hours.</p>
+                            </div>
+                            
+                            <span class="detour-time">Approx. 2 hours</span>
+                            <button class="btn-add-journey">Add to my journey ↗</button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Bottom Story Wave Banner -->
+                <div class="scenic-bottom-banner">
+                    <div class="journey-wave-diagram">
+                        <svg width="180" height="35" viewBox="0 0 180 35" fill="none">
+                            <path d="M 5 25 Q 45 5, 90 25 T 175 10" stroke="#d97706" stroke-width="2" fill="none"/>
+                            <circle cx="5" cy="25" r="3" fill="#d97706"/>
+                            <circle cx="90" cy="25" r="3" fill="#d97706"/>
+                            <circle cx="175" cy="10" r="3" fill="#d97706"/>
+                        </svg>
+                        <div class="wave-labels">
+                            <span>Jaipur</span>
+                            <span>Craft village</span>
+                            <span>Your story</span>
+                        </div>
+                    </div>
+                    
+                    <div class="banner-center-text">
+                        <h4>Your destination + what you love = a more meaningful nearby discovery.</h4>
+                        <p>Illustrative recommendations, not verified listings. Confirm access, timings and local guidance before you travel.</p>
+                    </div>
+                    
+                    <button class="btn-discover-gems">Discover Hidden Gems</button>
+                </div>
+
+            </div>
+        </section>
+        <!-- Section 4: Artisan Marketplace - "Meet the hands behind the heritage." -->
+        <section id="artisan-section" class="artisan-container">
+            <div class="artisan-content-wrapper">
+                
+                <!-- Section Header -->
+                <div class="artisan-intro-row">
+                    <div>
+                        <span class="artisan-eyebrow">MADE BY HAND. CRAFTED WITH SOUL.</span>
+                        <h2 class="artisan-heading">Meet the hands behind the heritage.</h2>
+                        <p class="artisan-subtitle">Discover the makers, materials, and traditions behind India's most meaningful crafts. Connect with local artisans and help keep their skills alive.</p>
+                    </div>
+                    <div class="artisan-header-actions">
+                        <button class="btn-artisan-primary">Explore Artisans</button>
+                        <button class="btn-artisan-secondary">Find Local Artisan</button>
+                    </div>
+                </div>
+
+                <!-- Green Notice Banner -->
+                <div class="artisan-notice-banner">
+                    <span class="notice-icon">💬</span>
+                    <p>These are illustrative shop profiles, not verified businesses. Products and price ranges are sample data; connect directly to confirm details.</p>
+                </div>
+
+                <!-- Filter Controls Bar -->
+                <div class="artisan-filter-bar">
+                    <div class="artisan-input-group flex-2">
+                        <label>Find artisan</label>
+                        <input type="text" placeholder="Search artisan, craft or material">
+                    </div>
+                    <div class="artisan-input-group flex-1">
+                        <label>Craft category</label>
+                        <select>
+                            <option>All crafts</option>
+                            <option>Textiles</option>
+                            <option>Pottery</option>
+                            <option>Embroidery</option>
+                            <option>Woodwork</option>
+                        </select>
+                    </div>
+                    <div class="artisan-input-group flex-1">
+                        <label>State</label>
+                        <select>
+                            <option>All states</option>
+                            <option>Rajasthan</option>
+                            <option>Jammu & Kashmir</option>
+                            <option>Kerala</option>
+                            <option>Gujarat</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Artisan Shop Cards Grid -->
+                <div class="artisans-grid">
+                    
+                    <!-- Card 1 -->
+                    <div class="artisan-card">
+                        <div class="artisan-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1617694820985-a5476fe22722?q=80&w=1631&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Kashmir Loom House">
+                        </div>
+                        <div class="artisan-card-details">
+                            <span class="artisan-cat-tag">SHAWLS & HANDLOOM TEXTILES</span>
+                            <h3>Kashmir Loom House</h3>
+                            <span class="artisan-location">Srinagar, Jammu & Kashmir</span>
+                            <span class="artisan-material">Featured material: Wool</span>
+                            <p class="artisan-snippet">Soft-woven layers inspired by the valleys and weavers of Pashmina.</p>
+                            
+                            <div class="artisan-card-footer">
+                                <div>
+                                    <span class="price-val">₹2,500–₹12,000</span>
+                                    <span class="price-label">INDICATIVE RANGE</span>
+                                </div>
+                                <button class="btn-view-shop">View Shop ↗</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="artisan-card">
+                        <div class="artisan-img-wrapper">
+                            <img src="https://plus.unsplash.com/premium_photo-1679809444327-c5818f22ac21?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Blue Pottery Studio">
+                        </div>
+                        <div class="artisan-card-details">
+                            <span class="artisan-cat-tag">BLUE POTTERY</span>
+                            <h3>Blue Pottery Studio</h3>
+                            <span class="artisan-location">Jaipur, Rajasthan</span>
+                            <span class="artisan-material">Featured material: Quartz-based ceramic</span>
+                            <p class="artisan-snippet">Floral bowls and decorative tiles, shaped by a distinctive Jaipur tradition.</p>
+                            
+                            <div class="artisan-card-footer">
+                                <div>
+                                    <span class="price-val">₹350–₹1,800</span>
+                                    <span class="price-label">INDICATIVE RANGE</span>
+                                </div>
+                                <button class="btn-view-shop">View Shop ↗</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="artisan-card">
+                        <div class="artisan-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1560579392-7031c9c222f5?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Banaras Weaves">
+                        </div>
+                        <div class="artisan-card-details">
+                            <span class="artisan-cat-tag">SILK WEAVING</span>
+                            <h3>Banaras Weaves</h3>
+                            <span class="artisan-location">Varanasi, Uttar Pradesh</span>
+                            <span class="artisan-material">Featured material: Silk</span>
+                            <p class="artisan-snippet">Luminous handloom silks with patterns passed down through generations.</p>
+                            
+                            <div class="artisan-card-footer">
+                                <div>
+                                    <span class="price-val">₹1,800–₹15,000</span>
+                                    <span class="price-label">INDICATIVE RANGE</span>
+                                </div>
+                                <button class="btn-view-shop">View Shop ↗</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="artisan-card">
+                        <div class="artisan-img-wrapper">
+                            <img src="https://plus.unsplash.com/premium_photo-1718570265514-cb05defa16e7?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Kutch Craft Collective">
+                        </div>
+                        <div class="artisan-card-details">
+                            <span class="artisan-cat-tag">EMBROIDERY & MIRRORWORK</span>
+                            <h3>Kutch Craft Collective</h3>
+                            <span class="artisan-location">Bhuj, Gujarat</span>
+                            <span class="artisan-material">Featured material: Cotton</span>
+                            <p class="artisan-snippet">Colour, stitch and tiny mirrors tell the stories of Kutch.</p>
+                            
+                            <div class="artisan-card-footer">
+                                <div>
+                                    <span class="price-val">₹450–₹4,500</span>
+                                    <span class="price-label">INDICATIVE RANGE</span>
+                                </div>
+                                <button class="btn-view-shop">View Shop ↗</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="artisan-card">
+                        <div class="artisan-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1766585749051-bd83c5c3f640?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Channapatna Toy Makers">
+                        </div>
+                        <div class="artisan-card-details">
+                            <span class="artisan-cat-tag">LACQUERED WOODEN TOYS</span>
+                            <h3>Channapatna Toy Makers</h3>
+                            <span class="artisan-location">Channapatna, Karnataka</span>
+                            <span class="artisan-material">Featured material: Wood</span>
+                            <p class="artisan-snippet">Playful forms and bright lacquer, made for small everyday joy.</p>
+                            
+                            <div class="artisan-card-footer">
+                                <div>
+                                    <span class="price-val">₹200–₹2,000</span>
+                                    <span class="price-label">INDICATIVE RANGE</span>
+                                </div>
+                                <button class="btn-view-shop">View Shop ↗</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="artisan-card">
+                        <div class="artisan-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1652355039648-56861c2d3c43?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Madhubani Art Studio">
+                        </div>
+                        <div class="artisan-card-details">
+                            <span class="artisan-cat-tag">PAINTING & FOLK ART</span>
+                            <h3>Madhubani Art Studio</h3>
+                            <span class="artisan-location">Madhubani, Bihar</span>
+                            <span class="artisan-material">Featured material: Handmade paper & natural pigments</span>
+                            <p class="artisan-snippet">Intricate folk paintings rooted in the visual language of Mithila.</p>
+                            
+                            <div class="artisan-card-footer">
+                                <div>
+                                    <span class="price-val">₹500–₹8,000</span>
+                                    <span class="price-label">INDICATIVE RANGE</span>
+                                </div>
+                                <button class="btn-view-shop">View Shop ↗</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 7 -->
+                    <div class="artisan-card">
+                        <div class="artisan-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1606681246594-372e9e133ac1?q=80&w=678&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Kullu Wool Works">
+                        </div>
+                        <div class="artisan-card-details">
+                            <span class="artisan-cat-tag">WOVEN SHAWLS</span>
+                            <h3>Kullu Wool Works</h3>
+                            <span class="artisan-location">Kullu, Himachal Pradesh</span>
+                            <span class="artisan-material">Featured material: Wool</span>
+                            <p class="artisan-snippet">Mountain warmth with bold borders and careful handwoven detail.</p>
+                            
+                            <div class="artisan-card-footer">
+                                <div>
+                                    <span class="price-val">₹600–₹4,200</span>
+                                    <span class="price-label">INDICATIVE RANGE</span>
+                                </div>
+                                <button class="btn-view-shop">View Shop ↗</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 8 -->
+                    <div class="artisan-card">
+                        <div class="artisan-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1784163497686-14b9de87986b?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Kochi Coconut Craft">
+                        </div>
+                        <div class="artisan-card-details">
+                            <span class="artisan-cat-tag">NATURAL MATERIAL CRAFTS</span>
+                            <h3>Kochi Coconut Craft</h3>
+                            <span class="artisan-location">Kochi, Kerala</span>
+                            <span class="artisan-material">Featured material: Coconut shell</span>
+                            <p class="artisan-snippet">Polished coconut shells become bowls, keepsakes and useful utensils.</p>
+                            
+                            <div class="artisan-card-footer">
+                                <div>
+                                    <span class="price-val">₹150–₹1,200</span>
+                                    <span class="price-label">INDICATIVE RANGE</span>
+                                </div>
+                                <button class="btn-view-shop">View Shop ↗</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 9 -->
+                    <div class="artisan-card">
+                        <div class="artisan-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1767330855007-4439d72e0c7d?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Blue Hills Bamboo Crafts">
+                        </div>
+                        <div class="artisan-card-details">
+                            <span class="artisan-cat-tag">BAMBOO CRAFTS</span>
+                            <h3>Blue Hills Bamboo Crafts</h3>
+                            <span class="artisan-location">Shillong, Meghalaya</span>
+                            <span class="artisan-material">Featured material: Bamboo</span>
+                            <p class="artisan-snippet">Light, useful baskets and home objects woven with a calm sensibility.</p>
+                            
+                            <div class="artisan-card-footer">
+                                <div>
+                                    <span class="price-val">₹250–₹2,100</span>
+                                    <span class="price-label">INDICATIVE RANGE</span>
+                                </div>
+                                <button class="btn-view-shop">View Shop ↗</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Footer Pagination -->
+                <div class="artisan-grid-footer">
+                    <span class="footer-count">Showing 1–9 of 45 illustrative artisan profiles</span>
+                    <div class="pagination-controls">
+                        <button class="page-arrow">← Previous</button>
+                        <button class="page-num active">1</button>
+                        <button class="page-num">2</button>
+                        <button class="page-num">3</button>
+                        <button class="page-arrow">Next ↗</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- Section 5: Process / How It Works - "From a travel idea to a journey worth remembering." -->
+        <section id="process-section" class="process-container">
+            <div class="process-content-wrapper">
+                
+                <!-- Section Intro -->
+                <div class="process-intro-row">
+                    <div class="process-intro-left">
+                        <span class="process-eyebrow">YOUR JOURNEY, SIMPLIFIED</span>
+                        <h2 class="process-heading">From a travel idea to a journey worth remembering.</h2>
+                        <p class="process-subtitle">Less time searching. More time experiencing India.</p>
+                    </div>
+                    <div class="process-intro-right">
+                        <h3 class="process-tagline">A little structure. A lot of possibility.</h3>
+                    </div>
+                </div>
+
+                <!-- Steps Grid (2 Columns) -->
+                <div class="process-grid">
+                    
+                    <!-- Step 01 -->
+                    <div class="process-step">
+                        <span class="step-num">01</span>
+                        <div class="step-body">
+                            <h3>Tell us what you love</h3>
+                            <p>Enter your destination, budget, travel dates, group size, and interests.</p>
+                        </div>
+                        <span class="step-icon">♡</span>
+                    </div>
+
+                    <!-- Step 02 -->
+                    <div class="process-step">
+                        <span class="step-num">02</span>
+                        <div class="step-body">
+                            <h3>Plan with intelligence</h3>
+                            <p>Traveller preferences help shape proposed destinations and experiences. This concept uses sample data, not live AI.</p>
+                        </div>
+                        <span class="step-icon">🧭</span>
+                    </div>
+
+                    <!-- Step 03 -->
+                    <div class="process-step">
+                        <span class="step-num">03</span>
+                        <div class="step-body">
+                            <h3>Build your itinerary</h3>
+                            <p>Explore a day-wise plan with suggested routes, activities, and estimated budgets.</p>
+                        </div>
+                        <span class="step-icon">🔀</span>
+                    </div>
+
+                    <!-- Step 04 -->
+                    <div class="process-step">
+                        <span class="step-num">04</span>
+                        <div class="step-body">
+                            <h3>Discover local experiences</h3>
+                            <p>Consider stays, local food, transport, hidden gems and cultural activities along your route.</p>
+                        </div>
+                        <span class="step-icon">📍</span>
+                    </div>
+
+                    <!-- Step 05 -->
+                    <div class="process-step">
+                        <span class="step-num">05</span>
+                        <div class="step-body">
+                            <h3>Connect with local makers</h3>
+                            <p>Explore artisan shops, craft stories and handmade products from the places you visit.</p>
+                        </div>
+                        <span class="step-icon">🖐️</span>
+                    </div>
+
+                    <!-- Step 06 -->
+                    <div class="process-step">
+                        <span class="step-num">06</span>
+                        <div class="step-body">
+                            <h3>Travel with confidence</h3>
+                            <p>Find practical guidance and a dedicated place for emergency resources. Confirm local contacts before departure.</p>
+                        </div>
+                        <span class="step-icon">🛡️</span>
+                    </div>
+
+                    <!-- Step 07 -->
+                    <div class="process-step">
+                        <span class="step-num">07</span>
+                        <div class="step-body">
+                            <h3>Leave a positive impact</h3>
+                            <p>Choose experiences that support local businesses, communities and the places they call home.</p>
+                        </div>
+                        <span class="step-icon">🌿</span>
+                    </div>
+
+                </div>
+
+                <!-- Safety Banner -->
+                <div class="process-safety-banner">
+                    <span class="safety-icon">ⓘ</span>
+                    <p>Travel safety starts before you leave: check official local advice, save emergency contacts offline, and share your route with someone you trust. No live emergency integrations are connected.</p>
+                </div>
+
+            </div>
+        </section>
+        <!-- Section 6: Impact & Purpose - "Every journey can make a difference." -->
+        <section id="impact-purpose-section" class="impact-purpose-container">
+            <div class="impact-purpose-content-wrapper">
+                
+                <!-- Section Header -->
+                <div class="impact-purpose-header">
+                    <span class="impact-purpose-eyebrow">TRAVEL THAT GIVES BACK</span>
+                    <h2 class="impact-purpose-heading">Every journey can make a difference.</h2>
+                    <p class="impact-purpose-subtitle">We believe discovering India should also help sustain the communities, traditions, and local economies that make each destination special.</p>
+                </div>
+
+                <!-- 3 Feature Cards Grid -->
+                <div class="impact-purpose-grid">
+                    
+                    <!-- Card 1 -->
+                    <div class="impact-purpose-card">
+                        <div class="impact-card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1590180021913-f5e9eb51644c?q=80&w=1198&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Local Economic Empowerment">
+                        </div>
+                        <h3>Local Economic Empowerment</h3>
+                        <p>Help travellers discover local shops, services, experiences and independent businesses. Keep more of the journey connected to the people who live there.</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="impact-purpose-card">
+                        <div class="impact-card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1773847099204-238d283b2845?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Cultural Preservation">
+                        </div>
+                        <h3>Cultural Preservation</h3>
+                        <p>Make traditional crafts, artisan stories and regional heritage more visible. A conversation with a maker can carry a tradition further.</p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="impact-purpose-card">
+                        <div class="impact-card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=600&q=80" alt="Responsible Discovery">
+                        </div>
+                        <h3>Responsible Discovery</h3>
+                        <p>Encourage respectful travel, informed choices and local participation, with consideration for the environment at every stop.</p>
+                    </div>
+
+                </div>
+
+                <!-- Flow Process Pill Banner -->
+                <div class="impact-flow-banner">
+                    <span class="flow-step">Traveller</span>
+                    <span class="flow-arrow">→</span>
+                    <span class="flow-step">Local Experience</span>
+                    <span class="flow-arrow">→</span>
+                    <span class="flow-step">Artisan / Local Business</span>
+                    <span class="flow-arrow">→</span>
+                    <span class="flow-step">Community Benefit</span>
+                </div>
+
+                <!-- Action Button -->
+                <button class="btn-travel-purpose">Travel with Purpose ↗</button>
+
+            </div>
+        </section>
+        <!-- Section 7: Responsible Travel Commitments - "Leave every place a little better." -->
+        <section id="commitment-section" class="commitment-container">
+            <div class="commitment-content-wrapper">
+                <div class="commitment-card">
+                    
+                    <!-- Left: Tea Plantation Image -->
+                    <div class="commitment-img-wrapper">
+                        <img src="https://plus.unsplash.com/premium_photo-1718146019640-445ef39ef25a?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Munnar Tea Plantation Green Hills">
+                    </div>
+
+                    <!-- Right: Dark Green Commitment Box -->
+                    <div class="commitment-details">
+                        <span class="commitment-eyebrow">SMALL CHOICES. LASTING RESPECT.</span>
+                        <h2 class="commitment-heading">Leave every place a little better.</h2>
+                        <p class="commitment-subtitle">Travel thoughtfully. Respect local cultures. Choose local whenever you can.</p>
+
+                        <h4 class="commitment-list-title">My responsible travel commitments</h4>
+
+                        <ul class="commitment-checklist">
+                            <li>
+                                <input type="checkbox" id="commit1" checked>
+                                <label for="commit1">Respect local customs and community traditions.</label>
+                            </li>
+                            <li>
+                                <input type="checkbox" id="commit2" checked>
+                                <label for="commit2">Reduce waste and avoid single-use plastics.</label>
+                            </li>
+                            <li>
+                                <input type="checkbox" id="commit3">
+                                <label for="commit3">Support locally owned shops and services.</label>
+                            </li>
+                            <li>
+                                <input type="checkbox" id="commit4">
+                                <label for="commit4">Follow local guidance on trails and natural sites.</label>
+                            </li>
+                            <li>
+                                <input type="checkbox" id="commit5">
+                                <label for="commit5">Respect people, wildlife and the environment.</label>
+                            </li>
+                        </ul>
+
+                        <button class="btn-plan-responsibly">Plan Responsibly ↗</button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        </div>
+    </div>
+    <!-- Section 8: Site Footer -->
+    <footer id="site-footer" class="site-footer">
+        <div class="footer-content-wrapper">
+            
+            <!-- Top Column Grid -->
+            <div class="footer-top-grid">
+                
+                <!-- Brand Column -->
+                <div class="footer-col brand-col">
+                    <div class="footer-logo">
+                        <span class="logo-main">K2K</span>
+                        <div class="logo-sub">
+                            <span>KASHMIR TO</span>
+                            <span>KANYAKUMARI</span>
+                        </div>
+                    </div>
+                    
+                    <h4 class="footer-tagline">Explore India. Experience Local.<br>Empower Bharat.</h4>
+                    <p class="footer-desc">A thoughtful way to discover India, shape your journey and connect with the people behind its heritage.</p>
+                    
+                    <div class="footer-social-icons">
+                        <a href="#" class="social-icon-btn">📷</a>
+                        <a href="#" class="social-icon-btn">🎥</a>
+                        <a href="#" class="social-icon-btn">💼</a>
+                    </div>
+                    <span class="social-disclaimer">Social links are placeholders.</span>
+                </div>
+
+                <!-- Navigation Columns -->
+                <div class="footer-col">
+                    <h5 class="col-title">Explore</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Discover India</a></li>
+                        <li><a href="#">Smart Detours</a></li>
+                        <li><a href="#">Local Artisans</a></li>
+                        <li><a href="#">How It Works</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h5 class="col-title">For travellers</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Build a Journey</a></li>
+                        <li><a href="#">Responsible Travel</a></li>
+                        <li><a href="#">Travel Safety</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h5 class="col-title">For artisans</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Register Your Shop</a></li>
+                        <li><a href="#">Manage Your Shop</a></li>
+                        <li><a href="#">How K2K Helps Artisans</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h5 class="col-title">Information</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">About K2K</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Horizontal Divider Line -->
+            <div class="footer-divider"></div>
+
+            <!-- Bottom Copyright Bar -->
+            <div class="footer-bottom-row">
+                <span class="copyright-text">© 2026 K2K. Explore India. Empower Bharat.</span>
+                <span class="slogan-text">From Kashmir to Kanyakumari, every journey tells a story.</span>
+            </div>
+
+        </div>
+    </footer>
+</body>
+</html>
