@@ -81,25 +81,35 @@ document.addEventListener("DOMContentLoaded", () => {
             buildBtn.style.opacity = "0.7";
 
             try {
-                // 3. Send data to local backend
+                // 1. Send data to your Python backend
                 const response = await fetch('http://localhost:8000/api/generate-itinerary', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({ destination, startDate, endDate, travelers, budget })
                 });
 
+                if (!response.ok) {
+                    throw new Error("Failed to generate itinerary. Please try again.");
+                }
+
                 const data = await response.json();
                 
-                // 4. Output the result
-                console.log("=== YOUR AI ITINERARY ===");
-                console.log(data.itinerary);
-                alert("Itinerary generated! Press F12 to read it in the browser console.");
+                // 2. Parse the Markdown and reveal the UI box
+                const resultContainer = document.getElementById('itinerary-result-container');
+                const resultContent = document.getElementById('itinerary-result-content');
+                
+                resultContent.innerHTML = marked.parse(data.itinerary);
+                resultContainer.style.display = 'block';
+                
+                // 3. Smoothly scroll the webpage down to the result
+                resultContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
                 
             } catch (error) {
+                // Keep this alert! It tells the user if the server crashed.
                 console.error(error);
-                alert("Error connecting to the AI planner.");
+                alert("Error connecting to the AI planner: " + error.message);
             } finally {
-                // Reset button UI
+                // Reset the button text back to normal
                 buildBtn.textContent = originalText;
                 buildBtn.style.opacity = "1";
             }
