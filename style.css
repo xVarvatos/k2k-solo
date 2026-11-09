@@ -1616,3 +1616,28 @@ body {
         text-align: center;
     }
 }
+/* Styling AI-Generated Markdown Content */
+#itinerary-result-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: #12202a;
+    margin-top: 25px;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 6px;
+}
+
+#itinerary-result-content ul {
+    margin: 10px 0 20px 20px;
+    padding: 0;
+}
+
+#itinerary-result-content li {
+    margin-bottom: 8px;
+    color: #334155;
+    line-height: 1.6;
+}
+
+#itinerary-result-content strong {
+    color: #d97706;
+}
