@@ -1616,3 +1616,346 @@ body {
         text-align: center;
     }
 }
+/* Styling AI-Generated Markdown Content */
+#itinerary-result-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: #12202a;
+    margin-top: 25px;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 6px;
+}
+
+#itinerary-result-content ul {
+    margin: 10px 0 20px 20px;
+    padding: 0;
+}
+
+#itinerary-result-content li {
+    margin-bottom: 8px;
+    color: #334155;
+    line-height: 1.6;
+}
+
+#itinerary-result-content strong {
+    color: #d97706;
+}
+
+/* =========================================================
+   K2K 5-CARD OVERLAPPING 3D COVERFLOW CAROUSEL (LARGE LAYOUT)
+   ========================================================= */
+.k2k-cf-section {
+  position: relative;
+  width: 100%;
+  background: transparent;
+  padding: clamp(72px, 9vw, 130px) 16px;
+  overflow-x: clip;
+  font-family: var(--font, inherit);
+}
+
+.k2k-cf-container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.k2k-cf-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto clamp(40px, 5vw, 64px);
+}
+
+.k2k-cf-eyebrow {
+  display: inline-block;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent, #d95f26);
+  margin-bottom: 12px;
+}
+
+.k2k-cf-heading {
+  font-size: clamp(30px, 4.2vw, 48px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--ink, inherit);
+  margin: 0 0 14px;
+}
+
+.k2k-cf-subtext {
+  font-size: clamp(15px, 1.7vw, 17.5px);
+  line-height: 1.6;
+  color: var(--muted, inherit);
+  opacity: 0.85;
+  margin: 0;
+}
+
+.k2k-cf-viewport {
+  position: relative;
+  width: 100%;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+/* Enlarged 1:1 Stage to cover prominent page area */
+.k2k-cf-stage {
+  --cf-card-size: clamp(290px, 35vw, 480px);
+  position: relative;
+  width: 100%;
+  height: var(--cf-card-size);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.k2k-cf-card {
+  position: absolute;
+  width: var(--cf-card-size);
+  height: var(--cf-card-size);
+  aspect-ratio: 1 / 1;
+  border-radius: var(--radius-lg, var(--radius, 26px));
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  background: rgba(15, 23, 36, 0.45);
+  box-shadow:
+    0 26px 56px -14px rgba(0, 0, 0, 0.45),
+    0 6px 20px -2px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  will-change: transform, opacity, filter;
+  transition:
+    transform 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.45s ease;
+}
+
+.k2k-cf-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+}
+
+/* Center Active Card */
+.k2k-cf-card[data-slot="0"] {
+  z-index: 3;
+  opacity: 1;
+  filter: brightness(1);
+  transform: translate3d(0%, 0, 0) scale(1);
+  box-shadow:
+    0 34px 72px -14px rgba(0, 0, 0, 0.56),
+    0 8px 24px -2px rgba(0, 0, 0, 0.24);
+}
+
+/* Inner Flanking Cards (Wider spread across viewport) */
+.k2k-cf-card[data-slot="-1"] {
+  z-index: 2;
+  opacity: 1;
+  filter: brightness(0.84);
+  transform: translate3d(-54%, 0, 0) scale(0.86);
+}
+
+.k2k-cf-card[data-slot="1"] {
+  z-index: 2;
+  opacity: 1;
+  filter: brightness(0.84);
+  transform: translate3d(54%, 0, 0) scale(0.86);
+}
+
+/* Outer Edge Cards (Wider spread across viewport) */
+.k2k-cf-card[data-slot="-2"] {
+  z-index: 1;
+  opacity: 1;
+  filter: brightness(0.64);
+  transform: translate3d(-82%, 0, 0) scale(0.74);
+}
+
+.k2k-cf-card[data-slot="2"] {
+  z-index: 1;
+  opacity: 1;
+  filter: brightness(0.64);
+  transform: translate3d(82%, 0, 0) scale(0.74);
+}
+
+/* Off-Stage Buffer Cards */
+.k2k-cf-card[data-slot="-3"] {
+  z-index: 0;
+  opacity: 0;
+  pointer-events: none;
+  filter: brightness(0.5);
+  transform: translate3d(-94%, 0, 0) scale(0.62);
+}
+
+.k2k-cf-card[data-slot="3"] {
+  z-index: 0;
+  opacity: 0;
+  pointer-events: none;
+  filter: brightness(0.5);
+  transform: translate3d(94%, 0, 0) scale(0.62);
+}
+
+/* Active-Card Caption Overlay */
+.k2k-cf-caption {
+  position: absolute;
+  inset: auto 0 0 0;
+  z-index: 2;
+  padding: 56px 26px 24px;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.62) 55%,
+    rgba(0, 0, 0, 0.88) 100%
+  );
+  color: #ffffff;
+  text-align: left;
+  opacity: 0;
+  transform: translateY(8px);
+  pointer-events: none;
+  transition: opacity 0.14s ease, transform 0.18s ease;
+}
+
+.k2k-cf-card[data-slot="0"] .k2k-cf-caption {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 0.42s ease 0.16s,
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.16s;
+}
+
+.k2k-cf-title {
+  font-size: clamp(20px, 2.2vw, 26px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin: 0 0 5px;
+  color: #ffffff;
+}
+
+.k2k-cf-region {
+  font-size: clamp(13px, 1.2vw, 15px);
+  font-weight: 500;
+  color: #f0b84b;
+  margin: 0;
+}
+
+/* Prev / Next Controls & Dots */
+.k2k-cf-controls {
+  margin-top: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+.k2k-cf-nav-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(148, 163, 184, 0.32);
+  background: rgba(15, 23, 36, 0.08);
+  color: var(--ink, inherit);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.18s ease, border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.k2k-cf-nav-btn:hover {
+  transform: scale(1.06);
+  background: #d95f26;
+  border-color: #d95f26;
+  color: #ffffff;
+}
+
+.k2k-cf-nav-btn svg {
+  width: 19px;
+  height: 19px;
+}
+
+.k2k-cf-dots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.k2k-cf-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  border: none;
+  padding: 0;
+  background: rgba(148, 163, 184, 0.45);
+  cursor: pointer;
+  transition: width 0.3s ease, background 0.3s ease;
+}
+
+.k2k-cf-dot.is-active {
+  width: 26px;
+  background: #d95f26;
+}
+
+/* Tablet & Mobile Responsive Scaling */
+@media (max-width: 960px) {
+  .k2k-cf-stage {
+    --cf-card-size: clamp(260px, 50vw, 370px);
+  }
+
+  .k2k-cf-card[data-slot="-1"] { transform: translate3d(-46%, 0, 0) scale(0.86); }
+  .k2k-cf-card[data-slot="1"]  { transform: translate3d(46%, 0, 0) scale(0.86); }
+  .k2k-cf-card[data-slot="-2"] { transform: translate3d(-66%, 0, 0) scale(0.74); }
+  .k2k-cf-card[data-slot="2"]  { transform: translate3d(66%, 0, 0) scale(0.74); }
+}
+
+@media (max-width: 560px) {
+  .k2k-cf-stage {
+    --cf-card-size: clamp(230px, 64vw, 300px);
+  }
+
+  .k2k-cf-card[data-slot="-1"] { transform: translate3d(-38%, 0, 0) scale(0.86); }
+  .k2k-cf-card[data-slot="1"]  { transform: translate3d(38%, 0, 0) scale(0.86); }
+  .k2k-cf-card[data-slot="-2"] { transform: translate3d(-54%, 0, 0) scale(0.74); }
+  .k2k-cf-card[data-slot="2"]  { transform: translate3d(54%, 0, 0) scale(0.74); }
+
+  .k2k-cf-caption {
+    padding: 40px 18px 16px;
+  }
+}
+
+/* =========================================================
+   K2K SCROLL-DRIVEN CORNER WINDMILL ACCENT
+   ========================================================= */
+.k2k-windmill-corner {
+  position: fixed;
+  bottom: 24px; /* bottom-6 */
+  right: 24px;  /* right-6 */
+  width: 48px;
+  height: 48px;
+  z-index: 40;
+  pointer-events: none;
+  user-select: none;
+  /* Muted slate neutral that stays readable on light and dark K2K sections */
+  color: var(--muted, #64748b);
+  opacity: 0; /* Fades in smoothly to 0.56 once past the hero fold */
+  will-change: opacity;
+}
+
+#pin-windmill-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  filter: drop-shadow(0 2px 8px rgba(15, 23, 36, 0.14));
+}
+
+@media (max-width: 640px) {
+  .k2k-windmill-corner {
+    bottom: 16px; /* bottom-4 */
+    right: 16px;  /* right-4 */
+    width: 36px;
+    height: 36px;
+  }
+}
